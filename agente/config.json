@@ -1,0 +1,10 @@
+{
+  "nombre": "Semilla",
+  "modelo": "claude-opus-5-5",
+  "esfuerzo": "high",
+  "vida_inicial_dolares": 50,
+  "presupuesto_ronda_dolares": 1.0,
+  "horario_cron": "23 9,13,17,21 * * *",
+  "zona_horaria": "Europe/Madrid",
+  "web": false
+}
